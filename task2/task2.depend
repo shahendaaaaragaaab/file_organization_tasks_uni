@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1795780901 source:c:\users\cs\documents\c++\task2\main.cpp
+	<iostream>
+	<fstream>
+
